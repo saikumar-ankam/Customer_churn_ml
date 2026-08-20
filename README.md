@@ -1,5 +1,9 @@
 # Customer Churn Prediction using Machine Learning
 
+## 🚀 Live Demo
+
+👉 [Customer Churn Prediction App :] (https://customerchurnml-av8hjjhd4rsxsjaiwbkzpq.streamlit.app/)
+
 ## 📌 Project Overview
 
 This project predicts whether a telecom customer is likely to churn using Machine Learning.
