@@ -175,23 +175,18 @@ if st.button("Predict Churn"):
     no_probability = probabilities[0]
     yes_probability = probabilities[1]
 
-
-
-if prediction == "Yes":
-    st.error("⚠️ Customer is likely to churn.")
-    st.warning(
-        "Recommendation: Consider a retention offer, "
-        "personalized support, or a contract incentive."
-    )
-else:
-    st.success("✅ Customer is not likely to churn.")
-    st.info(
-        "Recommendation: Continue regular engagement "
-        "and monitor customer satisfaction."
-    )
-
-
-
+    if prediction == "Yes":
+        st.error("⚠️ Customer is likely to churn.")
+        st.warning(
+            "Recommendation: Consider a retention offer, "
+            "personalized support, or a contract incentive."
+        )
+    else:
+        st.success("✅ Customer is not likely to churn.")
+        st.info(
+            "Recommendation: Continue regular engagement "
+            "and monitor customer satisfaction."
+        )
 
     st.write(f"Churn Probability: {yes_probability:.2%}")
     st.progress(float(yes_probability))
